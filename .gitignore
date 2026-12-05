@@ -1,0 +1,22 @@
+# Runtime state written next to the app
+keepbreaker_settings.json
+keepbreaker_error.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Personal Keep exports, share pages and the original brief (not for GitHub)
+运动记录示例/
+描述.txt
+说明书初稿.txt
+
+# Old generated output backup
+backup/
+
+# Unzipped portable runtime: keep dist/KeepBreaker-portable.zip instead
+dist/KeepBreaker-portable/
+
+# Local scratch / test output
+_*/
+*.tmp

@@ -1,0 +1,41 @@
+﻿KeepBreaker 生成摘要
+====================
+生成日期窗口: 2026-09-04 ~ 2026-12-02
+记录数量: 30
+总里程: 93.020 km
+总时长: 13:40:41
+单次时长: 25:01 ~ 29:23
+单次里程: 3.05 ~ 3.15 km
+配速范围: 8:06.4 ~ 9:30.2 /km
+
+逐条记录:
+  2026-09-04 17:40:02    28:21   3.13 km  9:02.6/km  4 laps  294 records  activity_20260904_174002.fit
+  2026-09-07 17:49:02    28:50   3.05 km  9:27.2/km  4 laps  299 records  activity_20260907_174902.fit
+  2026-09-10 18:47:56    28:45   3.08 km  9:20.6/km  4 laps  298 records  activity_20260910_184756.fit
+  2026-09-14 17:28:18    27:08   3.10 km  8:46.0/km  4 laps  282 records  activity_20260914_172818.fit
+  2026-09-17 18:41:21    27:14   3.12 km  8:44.0/km  4 laps  283 records  activity_20260917_184121.fit
+  2026-09-20 16:58:07    28:40   3.08 km  9:18.4/km  4 laps  298 records  activity_20260920_165807.fit
+  2026-09-22 17:04:47    27:32   3.07 km  8:59.0/km  4 laps  286 records  activity_20260922_170447.fit
+  2026-09-27 18:06:20    26:22   3.10 km  8:30.6/km  4 laps  274 records  activity_20260927_180620.fit
+  2026-09-29 18:24:18    28:56   3.15 km  9:11.1/km  4 laps  300 records  activity_20260929_182418.fit
+  2026-10-01 18:44:02    25:38   3.14 km  8:09.4/km  4 laps  266 records  activity_20261001_184402.fit
+  2026-10-04 18:34:01    29:09   3.12 km  9:20.8/km  4 laps  303 records  activity_20261004_183401.fit
+  2026-10-09 17:04:05    25:01   3.09 km  8:06.4/km  4 laps  260 records  activity_20261009_170405.fit
+  2026-10-12 18:05:25    29:12   3.07 km  9:30.2/km  4 laps  303 records  activity_20261012_180525.fit
+  2026-10-14 17:18:26    28:19   3.15 km  8:59.1/km  4 laps  294 records  activity_20261014_171826.fit
+  2026-10-17 18:06:58    26:21   3.13 km  8:24.9/km  4 laps  274 records  activity_20261017_180658.fit
+  2026-10-21 18:19:46    27:32   3.14 km  8:46.8/km  4 laps  286 records  activity_20261021_181946.fit
+  2026-10-24 17:16:04    26:25   3.06 km  8:38.6/km  4 laps  274 records  activity_20261024_171604.fit
+  2026-10-27 18:00:08    26:25   3.10 km  8:30.6/km  4 laps  274 records  activity_20261027_180008.fit
+  2026-10-28 18:22:13    27:33   3.08 km  8:56.5/km  4 laps  286 records  activity_20261028_182213.fit
+  2026-11-02 17:16:48    25:53   3.08 km  8:24.1/km  4 laps  269 records  activity_20261102_171648.fit
+  2026-11-04 16:52:37    26:04   3.10 km  8:24.1/km  4 laps  271 records  activity_20261104_165237.fit
+  2026-11-07 18:36:13    27:49   3.09 km  8:59.9/km  4 laps  289 records  activity_20261107_183613.fit
+  2026-11-09 18:07:34    28:20   3.13 km  9:02.7/km  4 laps  294 records  activity_20261109_180734.fit
+  2026-11-14 18:45:27    29:12   3.10 km  9:24.9/km  4 laps  303 records  activity_20261114_184527.fit
+  2026-11-16 17:13:48    28:01   3.11 km  9:01.1/km  4 laps  291 records  activity_20261116_171348.fit
+  2026-11-20 17:21:46    25:19   3.06 km  8:16.0/km  4 laps  263 records  activity_20261120_172146.fit
+  2026-11-22 18:23:38    29:23   3.13 km  9:23.5/km  4 laps  305 records  activity_20261122_182338.fit
+  2026-11-26 18:54:02    26:16   3.07 km  8:34.1/km  4 laps  273 records  activity_20261126_185402.fit
+  2026-11-27 17:34:52    25:33   3.13 km  8:10.4/km  4 laps  265 records  activity_20261127_173452.fit
+  2026-12-02 18:15:56    25:28   3.07 km  8:17.4/km  4 laps  264 records  activity_20261202_181556.fit
